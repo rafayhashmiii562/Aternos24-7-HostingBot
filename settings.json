@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "minecraftnet-N8nP.aternos.me",
-    "port": 49195,
+    "ip": "palycraft11.aternos.me",
+    "port": 53584,
     "version": "",
     "try-creative": false
   },
